@@ -1,0 +1,103 @@
+body {
+  background-color: rgb(223, 245, 165);
+}
+h2,
+h1,
+h3 {
+  color: rgb(42, 51, 17);
+
+  border-radius: 10px;
+  padding: 10px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+h1 {
+  background-color: rgb(42, 51, 17);
+  color: rgb(223, 245, 165);
+}
+h3 {
+  background-color: rgb(209, 218, 185);
+  color: rgb(42, 51, 17);
+}
+p {
+  background-color: rgb(209, 218, 185);
+  font-family: "Times New Roman", Times, serif;
+}
+p {
+  color: rgb(42, 51, 17);
+}
+
+footer {
+  color: rgb(42, 51, 17);
+}
+
+body {
+  margin-left: 20px;
+}
+body {
+  margin-right: 60px;
+}
+section {
+  margin-top: 30px;
+}
+
+h2,
+h1,
+h3 {
+  letter-spacing: 8px;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+p {
+  border-style: solid;
+  border-radius: 10px;
+}
+
+p {
+  padding: 10px;
+  text-wrap: balance;
+  line-height: normal;
+}
+
+button {
+  background-color: red;
+  color: rgb(255, 255, 255);
+  border-radius: 4px;
+  font-family: "Times New Roman", Times, serif;
+}
+button:hover {
+  color: rgb(42, 51, 17);
+}
+strong {
+  color: rgb(42, 51, 17);
+}
+li {
+  color: rgb(42, 51, 17);
+}
+nav ul {
+  background-color: rgb(209, 218, 185);
+  line-height: 1.1;
+  display: flex;
+  list-style-type: none;
+  justify-content: space-evenly;
+}
+nav a {
+  color: rgb(42, 51, 17);
+}
+ul {
+  padding-left: 1.2rem;
+}
+
+nav li {
+  outline: 2px color(red);
+  color: red;
+  margin: 1rem;
+}
+img {
+  max-width: 100%;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+}
